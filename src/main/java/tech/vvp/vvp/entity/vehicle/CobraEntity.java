@@ -1,6 +1,5 @@
 package tech.vvp.vvp.entity.vehicle;
 
-import com.atsuishio.superbwarfare.entity.vehicle.damage.DamageModifier;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.level.Level;
 import java.lang.reflect.Field;
@@ -24,12 +23,6 @@ public class CobraEntity extends VvpVehicleBase {
 
     public CobraEntity(EntityType<CobraEntity> type, Level world) {
         super(type, world);
-    }
-
-    @Override
-    public DamageModifier getDamageModifier() {
-        return super.getDamageModifier()
-                .custom((source, damage) -> getSourceAngle(source, 0.4f) * damage);
     }
 
     public float getPropellerRot() {

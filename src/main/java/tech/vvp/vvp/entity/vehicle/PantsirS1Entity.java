@@ -133,12 +133,6 @@ public class PantsirS1Entity extends CamoVehicleBase {
         return CAMO_NAMES;
     }
 
-    @Override
-    public DamageModifier getDamageModifier() {
-        return super.getDamageModifier()
-                .custom((source, damage) -> getSourceAngle(source, 0.4f) * damage);
-    }
-
     /**
      * Переопределяем управление башней - при захвате цели используем автонаведение
      * Работает и на сервере и на клиенте через синхронизированные данные

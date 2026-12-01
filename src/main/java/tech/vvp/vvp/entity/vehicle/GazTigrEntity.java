@@ -47,12 +47,6 @@ public class GazTigrEntity extends VvpVehicleBase {
     }
 
     @Override
-    public DamageModifier getDamageModifier() {
-        return super.getDamageModifier()
-                .custom((source, damage) -> getSourceAngle(source, 0.4f) * damage);
-    }
-
-    @Override
     public void addAdditionalSaveData(net.minecraft.nbt.CompoundTag compound) {
         super.addAdditionalSaveData(compound);
         compound.putFloat("SteeringAngle", getSteeringAngle());

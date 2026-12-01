@@ -33,13 +33,13 @@ side="BOTH"
 [[dependencies."${mod_id}"]]
 modId = "superbwarfare"
 type = "required"
-versionRange = "[0.8.9,)"
+versionRange = "[0.8.9.2,)"
 ordering = "NONE"
 side = "BOTH"
 
 [[dependencies."${mod_id}"]]
 modId = "geckolib"
 type = "required"
-versionRange = "[4.6.0,)"
+versionRange = "[4.9.5,)"
 ordering = "NONE"
 side = "BOTH"

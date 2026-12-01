@@ -389,7 +389,8 @@
     "@superbwarfare:mortar_shell * 1.25",
     "@superbwarfare:tm_62 * 2.5",
     "@superbwarfare:wire_guide_missile * 1",
-    "All - 20"
+    "All - 20",
+    "$entity.getSourceAngle(source, 0.4) * damage"
   ],
   "DestroyInfo": {
     "ParticleType": "Giant",

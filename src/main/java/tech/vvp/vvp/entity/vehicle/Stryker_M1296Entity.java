@@ -28,10 +28,4 @@ public class Stryker_M1296Entity extends CamoVehicleBase {
     public String[] getCamoNames() {
         return CAMO_NAMES;
     }
-
-    @Override
-    public DamageModifier getDamageModifier() {
-        return super.getDamageModifier()
-                .custom((source, damage) -> getSourceAngle(source, 0.4f) * damage);
-    }
 }

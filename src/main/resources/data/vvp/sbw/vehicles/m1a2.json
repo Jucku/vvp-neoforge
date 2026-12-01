@@ -306,7 +306,8 @@
     "#superbwarfare:projectile * 0.16",
     "superbwarfare:vehicle_strike * 2.8",
     "@#superbwarfare:aerial_bomb * 3",
-    "All - 16"
+    "All - 16",
+    "$entity.getSourceAngle(source, 0.4) * damage"
   ],
   "VehicleContainerType": "Large",
   "DestroyInfo": {

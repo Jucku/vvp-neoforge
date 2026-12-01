@@ -443,7 +443,8 @@
     "@#superbwarfare:at_rocket * 1.5",
     "All * 0.77",
     "All - 10",
-    "@#superbwarfare:aerial_bomb * 2"
+    "@#superbwarfare:aerial_bomb * 2",
+    "$entity.getSourceAngle(source, 0.4) * damage"
   ],
   "DestroyInfo": {
     "ParticleType": "Giant",

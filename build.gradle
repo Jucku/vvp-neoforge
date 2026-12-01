@@ -2,7 +2,7 @@ plugins {
     id 'java-library'
     id 'maven-publish'
     id 'idea'
-    id 'net.neoforged.moddev' version '2.0.141'
+    id 'net.neoforged.moddev' version '2.0.148'
     id 'org.jetbrains.kotlin.jvm' version '2.1.20'
     id 'org.jetbrains.kotlin.plugin.serialization' version '2.1.20'
 }
@@ -135,13 +135,13 @@ configurations {
 }
 
 dependencies {
-    implementation "maven.modrinth:superb-warfare:Qdwf6rIX"
-    runtimeOnly "thedarkcolour:kotlinforforge-neoforge:5.11.0"
+    implementation "maven.modrinth:superb-warfare:0.8.9.2-hotfix"
+    runtimeOnly "thedarkcolour:kotlinforforge-neoforge:5.13.0"
 
-    implementation "software.bernie.geckolib:geckolib-neoforge-1.21.1:4.8.4"
+    implementation "software.bernie.geckolib:geckolib-neoforge-1.21.1:4.9.5"
 
-    runtimeOnly "top.theillusivec4.curios:curios-neoforge:9.5.1+1.21.1"
-    compileOnly "top.theillusivec4.curios:curios-neoforge:9.5.1+1.21.1:api"
+    runtimeOnly "top.theillusivec4.curios:curios-neoforge:9.6.1+1.21.1"
+    compileOnly "top.theillusivec4.curios:curios-neoforge:9.6.1+1.21.1:api"
 
     runtimeOnly "mezz.jei:jei-1.21.1-neoforge:19.27.0.340"
     compileOnly "mezz.jei:jei-1.21.1-neoforge-api:19.27.0.340"

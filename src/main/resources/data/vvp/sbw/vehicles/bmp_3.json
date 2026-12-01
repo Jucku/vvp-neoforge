@@ -441,7 +441,8 @@
     "@superbwarfare:javelin_missile * 0.8",
     "@superbwarfare:igla_9k38_missile * 0.75",
     "@superbwarfare:wire_guide_missile * 1",
-    "All - 11"
+    "All - 11",
+    "$entity.getSourceAngle(source, 0.4) * damage"
   ],
   "VehicleContainerType": "Medium",
   "DestroyInfo": {

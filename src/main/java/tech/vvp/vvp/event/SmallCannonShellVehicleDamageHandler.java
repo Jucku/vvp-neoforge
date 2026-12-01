@@ -34,14 +34,14 @@ public final class SmallCannonShellVehicleDamageHandler {
             return;
         }
 
-        shell.setDamageValue(shell.getDamageValue() * VEHICLE_AP_DAMAGE_MULTIPLIER);
-        shell.setExplosionDamageValue(shell.getExplosionDamageValue() * VEHICLE_AP_DAMAGE_MULTIPLIER);
+        shell.setDamage(shell.getDamage() * VEHICLE_AP_DAMAGE_MULTIPLIER);
+        shell.setExplosionDamage(shell.getExplosionDamage() * VEHICLE_AP_DAMAGE_MULTIPLIER);
     }
 
     /**
      * AP shells emphasize direct damage over splash (e.g. Terminator AP 45/15 vs HE 15/22).
      */
     private static boolean isArmorPiercingProfile(SmallCannonShellEntity shell) {
-        return shell.getDamageValue() > shell.getExplosionDamageValue();
+        return shell.getDamage() > shell.getExplosionDamage();
     }
 }
